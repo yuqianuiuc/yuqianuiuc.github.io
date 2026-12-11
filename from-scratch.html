@@ -4,142 +4,352 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Yuqian Wei">
+    <meta name="description" content="My Media Production and Creative Communication Portfolio">
     <title>My Media Production Journey</title>
     <link rel="stylesheet" href="css/scratch.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: #f2f5f8;
+            color: #263445;
+        }
+
+        header {
+            background-color: #263f5b;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background-color: #172b40;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section, article, aside {
+            background: white;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #315b7d;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        figure {
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #888;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dce8f2;
+        }
+
+        input, textarea, select {
+            padding: 8px;
+            margin: 6px 0;
+            max-width: 100%;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #315b7d;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        iframe {
+            width: 100%;
+            min-height: 400px;
+            border: 0;
+        }
+
+        footer {
+            background-color: #263f5b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
 </head>
 
-<body>
+<body id="top">
 
-    <header class="scratch-header">
-        <h1>My Media Production Journey</h1>
-        <p>Exploring creativity, storytelling, and digital media</p>
-    </header>
+<header>
+    <h1>My Media Production Journey</h1>
+    <p><strong>Media, Photography and Creative Communication</strong></p>
+    <p>Exploring creativity, storytelling and digital media.</p>
+</header>
 
-    <nav class="scratch-nav">
-        <a href="#interests">My Interests</a>
-        <a href="#video">Featured Video</a>
-        <a href="#tableau">Interactive Tableau</a>
-        <a href="index.html">Home</a>
-        <a href="resume.html">My Resume</a>
-        <a href="media.html">Creative Work</a>
-    </nav>
+<nav>
+    <a href="#about">About</a>
+    <a href="#interests">My Interests</a>
+    <a href="#skills">Skills</a>
+    <a href="#video">Video</a>
+    <a href="#tableau">Tableau</a>
+    <a href="#contact">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="media.html">Creative Work</a>
+</nav>
 
-    <main>
+<main>
 
-        <div class="intro-box">
-            <h2>Welcome to My Page</h2>
-            <p>
-                I am interested in media production, photography,
-                storytelling, and digital communication. This page
-                introduces some of my interests and explores how
-                visual media can communicate ideas and experiences.
-            </p>
+    <section id="about">
+        <h2>Welcome to My Website</h2>
 
+        <p>
+            Hello! My name is Yuqian Wei. I am interested in
+            <strong>media production</strong>, photography,
+            storytelling and digital communication.
+        </p>
+
+        <p>
+            I believe that visual media can communicate ideas,
+            share experiences and connect people.
+        </p>
+
+        <figure>
             <img
-                class="feature-image"
-                src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1100&q=85"
-                alt="Camera and media production equipment">
-        </div>
+                src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=85"
+                alt="Camera and video production equipment">
+            <figcaption>
+                Camera equipment and the art of visual storytelling.
+            </figcaption>
+        </figure>
 
-        <div class="interest-box" id="interests">
-            <h2>My Media Interests</h2>
+        <p>
+            My goal is to continue learning and developing my
+            creative and technical skills.
+        </p>
+    </section>
 
-            <ol>
-                <li>
-                    Photography
-                    <ul>
-                        <li>Portrait photography</li>
-                        <li>Event photography</li>
-                        <li>Visual storytelling</li>
-                    </ul>
-                </li>
+    <section id="interests">
+        <h2>My Media Interests</h2>
 
-                <li>
-                    Video Production
-                    <ul>
-                        <li>Pre-production planning</li>
-                        <li>Filming and editing</li>
-                        <li>Creative storytelling</li>
-                    </ul>
-                </li>
+        <h3>1. Photography</h3>
+        <p>Photography allows me to capture meaningful moments.</p>
 
-                <li>
-                    Digital Communication
-                    <ul>
-                        <li>Social media content</li>
-                        <li>Online audiences</li>
-                        <li>Visual design</li>
-                    </ul>
-                </li>
-            </ol>
+        <ul>
+            <li>Portrait photography</li>
+            <li>Event photography</li>
+            <li>Landscape photography</li>
+            <li>Visual storytelling</li>
+        </ul>
 
-            <p><a href="#top">Back to top</a></p>
-        </div>
+        <h3>2. Video Production</h3>
+        <p>Video combines images, sound and storytelling.</p>
 
-        <div class="video-box" id="video">
-            <h2>Featured Video</h2>
+        <ol>
+            <li>Planning and preparation</li>
+            <li>Filming and recording</li>
+            <li>Editing and production</li>
+            <li>Publishing and sharing</li>
+        </ol>
+
+        <h3>3. Digital Communication</h3>
+        <p>
+            Digital communication connects creators
+            with audiences around the world.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Media Skills</h2>
+
+        <table>
+            <caption>Media Production Skills and Interests</caption>
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Description</th>
+                    <th>Interest Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Photography</td>
+                    <td>Capturing images and moments</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>Video Editing</td>
+                    <td>Creating visual stories</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>Communication</td>
+                    <td>Sharing information and ideas</td>
+                    <td>High</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="video">
+        <h2>Featured Video</h2>
+
+        <p>
+            Video production is an important part of modern media.
+        </p>
+
+        <iframe
+            src="https://www.youtube.com/embed/ScMzIvxBSi4"
+            title="Featured video"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="tableau">
+        <h2>Interactive Tableau Visualization</h2>
+
+        <p>
+            Explore this interactive visualization of highly
+            rated movies.
+        </p>
+
+        <iframe
+            src="https://public.tableau.com/shared/JHS8T8RJN?:showVizHome=no&:embed=yes&:toolbar=yes"
+            title="IMDb Gems Tableau Visualization"
+            height="900">
+        </iframe>
+
+        <p>
+            <a href="https://public.tableau.com/shared/JHS8T8RJN"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Tableau Visualization
+            </a>
+        </p>
+    </section>
+
+    <section>
+        <h2>My Learning Goals</h2>
+
+        <article>
+            <h3>Creative Development</h3>
             <p>
-                Video is an important medium for combining images,
-                sound, and storytelling.
+                I want to improve my photography and video
+                production techniques.
             </p>
+        </article>
 
-            <div class="video-container">
-                <iframe
-                    src="https://www.youtube.com/embed/ScMzIvxBSi4"
-                    title="Featured YouTube video"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </div>
-
-        <div class="tableau-box" id="tableau">
-            <h2>Interactive Tableau Visualization</h2>
-
+        <article>
+            <h3>Technical Development</h3>
             <p>
-                Explore this interactive visualization of highly
-                rated movies. Hover over the data to discover movie
-                information.
+                I want to learn more about HTML, CSS and
+                digital communication tools.
             </p>
+        </article>
 
-            <div class="tableau-container">
-                <iframe
-                    src="https://public.tableau.com/shared/JHS8T8RJN?:showVizHome=no&:embed=yes&:toolbar=yes"
-                    title="IMDb Gems: Top-Rated Movie Showcase"
-                    width="100%"
-                    height="900"
-                    frameborder="0"
-                    allowfullscreen>
-                </iframe>
-            </div>
+        <aside>
+            <h3>A Personal Note</h3>
+            <blockquote>
+                Creativity is the ability to communicate
+                ideas in meaningful ways.
+            </blockquote>
+        </aside>
+    </section>
 
+    <section id="contact">
+        <h2>Contact and Feedback</h2>
+
+        <form action="#" method="get">
+
+            <label for="name">Your Name:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name"><br>
+
+            <label for="email">Your Email:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email"><br>
+
+            <label for="interest">Your Favorite Media:</label><br>
+            <select id="interest" name="interest">
+                <option value="photography">Photography</option>
+                <option value="video">Video Production</option>
+                <option value="communication">Digital Communication</option>
+            </select><br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message"
+                      rows="5" cols="40"
+                      placeholder="Write your message here"></textarea><br>
+
+            <input type="checkbox" id="subscribe" name="subscribe">
+            <label for="subscribe">I enjoy learning about media.</label>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </section>
+
+    <section>
+        <h2>Additional Information</h2>
+
+        <details>
+            <summary>What is media production?</summary>
             <p>
-                <a href="https://public.tableau.com/shared/JHS8T8RJN"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Open the Tableau visualization in a new window
-                </a>
+                Media production includes creating photographs,
+                videos and digital content for communication.
             </p>
-        </div>
+        </details>
 
-        <div class="reflection-box">
-            <h2>My Reflection</h2>
-            <p>
-                Media production brings together creativity,
-                technology, and communication. Through photography
-                and video, I can explore different perspectives and
-                share stories with a wider audience. I hope to
-                continue developing my skills in digital media and
-                visual communication.
-            </p>
-        </div>
+        <p>
+            This project demonstrates different HTML elements
+            and CSS styling techniques.
+        </p>
 
-    </main>
+        <p>
+            <a href="#top">Back to Top</a>
+        </p>
+    </section>
 
-    <footer class="scratch-footer">
-        <p>My Media Production Journey | 2026</p>
-        <p><a href="index.html">Return to My Professional Website</a></p>
-    </footer>
+</main>
+
+<footer>
+    <p>Yuqian Wei | Media Production | 2026</p>
+    <p>University of Houston</p>
+    <a href="index.html" style="color:white;">
+        Return to Home Page
+    </a>
+</footer>
 
 </body>
 </html>
